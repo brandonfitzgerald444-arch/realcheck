@@ -19,7 +19,7 @@ function incrementScans(): number {
 function levelColor(pct: number) {
   if (pct >= 60) return '#e87a7a'
   if (pct >= 35) return '#e8b87a'
-  return '#7ae8b4'
+  return 'var(--safe)'
 }
 
 function levelClass(pct: number) {
